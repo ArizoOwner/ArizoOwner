@@ -22,7 +22,7 @@ name:      "AmirHossein"         # AmirMSR
 location:  "Iran"
 studio:    "Arizo — Development & Design Studio"
 education: "Software Engineering · Fanni-Herfeyi University"
-shipping:  "Arizo-Agent 2.2 — Game Mode"
+shipping:  "Arizo-Agent 2.5 — your PC's screen, on the phone"
 status:    ONLINE
 ```
 
@@ -36,14 +36,14 @@ status:    ONLINE
 </td>
 <td width="45%" align="center" valign="middle">
 
-<a href="https://arizoteam.ir"><img src="https://img.shields.io/badge/Arizo--Agent-download-22d3ee?style=for-the-badge&labelColor=05040d&logo=windows11&logoColor=e879f9" alt="Download Arizo-Agent"/></a>
+<a href="https://arizoagent.arizoteam.ir"><img src="https://img.shields.io/badge/Arizo--Agent-download-22d3ee?style=for-the-badge&labelColor=05040d&logo=windows11&logoColor=e879f9" alt="Download Arizo-Agent"/></a>
 <a href="https://github.com/ArizoOwner/Arizo_Agent/releases/latest"><img src="https://img.shields.io/github/v/release/ArizoOwner/Arizo_Agent?style=for-the-badge&labelColor=05040d&color=e879f9&label=latest" alt="Latest release"/></a>
 
 <br/><br/>
 
-> **Now shipping: Arizo-Agent 2.2** — a Dynamic Island for Windows
-> with a little robot named Ari. New: **Game Mode**, with a real FPS
-> counter and CPU, GPU and temperature beside Ari while you play.
+> **Now shipping: Arizo-Agent 2.5** — a Dynamic Island for Windows
+> with a little robot named Ari. New: **your PC's screen on the phone**,
+> tap to click, plus media keys, lock, sleep and Antigravity from the phone.
 
 <br/>
 
@@ -57,7 +57,7 @@ status:    ONLINE
 
 <img src="assets/sec-projects.svg" width="100%" alt="Projects">
 
-<a href="https://github.com/ArizoOwner/Arizo_Agent"><img src="assets/flagship.svg" width="100%" alt="Arizo-Agent v2.2 — a Dynamic Island for Windows, with a little robot named Ari"></a>
+<a href="https://github.com/ArizoOwner/Arizo_Agent"><img src="assets/flagship.svg" width="100%" alt="Arizo-Agent v2.5 — a Dynamic Island for Windows, with a little robot named Ari"></a>
 
 </div>
 
@@ -67,11 +67,11 @@ status:    ONLINE
 
 ### Arizo-Agent
 
-<a href="https://arizoteam.ir"><img src="https://img.shields.io/badge/DOWNLOAD-arizoteam.ir-22d3ee?style=for-the-badge&logo=windows11&logoColor=05040d" alt="Download at arizoteam.ir"/></a>
+<a href="https://arizoagent.arizoteam.ir"><img src="https://img.shields.io/badge/DOWNLOAD-arizoagent.arizoteam.ir-22d3ee?style=for-the-badge&logo=windows11&logoColor=05040d" alt="Download at arizoagent.arizoteam.ir"/></a>
 
 > **A Dynamic Island for Windows 10/11**<br/>
 > Translate in place, Spotify, live football and crypto, Game Mode — with Ari the robot.<br/>
-> **The Bridge:** your phone and a second PC, at home or from anywhere through your own relay.<br/>
+> **Connect:** your phone and a second PC, at home or from anywhere through your own relay.<br/>
 > **Your AI on the go:** Claude Code and Antigravity on the PC, approved step by step from the phone.
 
 [![Intro](https://img.shields.io/badge/intro-Arizo__Agent-6d5cff?style=flat-square&logo=github&labelColor=05040d)](https://github.com/ArizoOwner/Arizo_Agent)
